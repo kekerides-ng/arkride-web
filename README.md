@@ -16,7 +16,7 @@ Next.js 16 application talking to the Arkride NestJS API.
 /admin                operations: driver verification review
 ```
 
----
+----
 
 ## Running it
 
